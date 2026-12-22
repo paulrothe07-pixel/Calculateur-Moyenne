@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="SI (moyenne>=10) ALORS" texte=""/>
+    <description courant="AFFICHER somme" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -39,6 +39,10 @@
             <item algoitem="somme PREND_LA_VALEUR somme+note" code="5#somme#somme+note#pasliste"/>
             <item algoitem="FIN_POUR" code="14#finpour"/>
         </item>
+        <item algoitem="AFFICHER &quot;Nombre de notes saisies : &quot;" code="4#Nombre de notes saisies : #0"/>
+        <item algoitem="AFFICHER nbNotes" code="3#nbNotes#1#pasliste"/>
+        <item algoitem="AFFICHER &quot;Total des notes : &quot;" code="4#Total des notes : #0"/>
+        <item algoitem="AFFICHER somme" code="3#somme#1#pasliste"/>
         <item algoitem="moyenne PREND_LA_VALEUR somme/nbNotes" code="5#moyenne#somme/nbNotes#pasliste"/>
         <item algoitem="AFFICHER &quot;Votre moyenne est : &quot;" code="4#Votre moyenne est : #0"/>
         <item algoitem="AFFICHER moyenne" code="3#moyenne#1#pasliste"/>
