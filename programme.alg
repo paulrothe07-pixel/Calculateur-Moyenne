@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="FIN_SI" texte=""/>
+    <description courant="SI (moyenne>=16) ALORS" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -15,9 +15,11 @@
         <item algoitem="i EST_DU_TYPE NOMBRE" code="1#NOMBRE#i"/>
         <item algoitem="noteMin EST_DU_TYPE NOMBRE" code="1#NOMBRE#noteMin"/>
         <item algoitem="noteMax EST_DU_TYPE NOMBRE" code="1#NOMBRE#noteMax"/>
+        <item algoitem="seuilValidation EST_DU_TYPE NOMBRE" code="1#NOMBRE#seuilValidation"/>
     </item>
     <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
         <item algoitem="somme PREND_LA_VALEUR 0" code="5#somme#0#pasliste"/>
+        <item algoitem="seuilValidation PREND_LA_VALEUR 10" code="5#seuilValidation#10#pasliste"/>
         <item algoitem="AFFICHER &quot;CALCULATEUR DE MOYENNE SCOLAIRE&quot;" code="4#CALCULATEUR DE MOYENNE SCOLAIRE#1"/>
         <item algoitem="AFFICHER &quot;Combien de notes souhaitez vous saisir (1 à 10) ?&quot;" code="4#Combien de notes souhaitez vous saisir (1 à 10) ?#1"/>
         <item algoitem="LIRE nbNotes" code="2#nbNotes#pasliste"/>
@@ -82,25 +84,25 @@
                 <item algoitem="FIN_SINON" code="11#finsinon"/>
             </item>
         </item>
-        <item algoitem="SI ((moyenne>=16)) ALORS" code="6#(moyenne>=16)">
+        <item algoitem="SI (moyenne>=16) ALORS" code="6#moyenne>=16">
             <item algoitem="DEBUT_SI" code="7#debutsi"/>
             <item algoitem="AFFICHER &quot;Appreciation : Tres bien.&quot;" code="4#Appreciation : Tres bien.#1"/>
             <item algoitem="FIN_SI" code="8#finsi"/>
             <item algoitem="SINON" code="9#sinon">
                 <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
-                <item algoitem="SI ((moyenne>=14)) ALORS" code="6#(moyenne>=14)">
+                <item algoitem="SI (moyenne>=14) ALORS" code="6#moyenne>=14">
                     <item algoitem="DEBUT_SI" code="7#debutsi"/>
                     <item algoitem="AFFICHER &quot;Appreciation : Bien.&quot;" code="4#Appreciation : Bien.#1"/>
                     <item algoitem="FIN_SI" code="8#finsi"/>
                     <item algoitem="SINON" code="9#sinon">
                         <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
-                        <item algoitem="SI ((moyenne>=12)) ALORS" code="6#(moyenne>=12)">
+                        <item algoitem="SI (moyenne>=12) ALORS" code="6#moyenne>=12">
                             <item algoitem="DEBUT_SI" code="7#debutsi"/>
                             <item algoitem="AFFICHER &quot;Appreciation : Assez bien.&quot;" code="4#Appreciation : Assez bien.#1"/>
                             <item algoitem="FIN_SI" code="8#finsi"/>
                             <item algoitem="SINON" code="9#sinon">
                                 <item algoitem="DEBUT_SINON" code="10#debutsinon"/>
-                                <item algoitem="SI ((moyenne>=10)) ALORS" code="6#(moyenne>=10)">
+                                <item algoitem="SI (moyenne>=seuilValidation) ALORS" code="6#moyenne>=seuilValidation">
                                     <item algoitem="DEBUT_SI" code="7#debutsi"/>
                                     <item algoitem="AFFICHER &quot;Appreciation : Passable.&quot;" code="4#Appreciation : Passable.#1"/>
                                     <item algoitem="FIN_SI" code="8#finsi"/>
