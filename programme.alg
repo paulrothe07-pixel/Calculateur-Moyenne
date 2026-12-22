@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="SI (moyenne>=16) ALORS" texte=""/>
+    <description courant="AFFICHER noteMin" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -40,8 +40,7 @@
                 <item algoitem="LIRE note" code="2#note#pasliste"/>
                 <item algoitem="FIN_TANT_QUE" code="17#fintantque"/>
             </item>
-            <item algoitem="somme PREND_LA_VALEUR somme+note" code="5#somme#somme+note#pasliste"/>
-            <item algoitem="SI (i=1) ALORS" code="6#i=1">
+            <item algoitem="SI (i==1) ALORS" code="6#i==1">
                 <item algoitem="DEBUT_SI" code="7#debutsi"/>
                 <item algoitem="noteMin PREND_LA_VALEUR note" code="5#noteMin#note#pasliste"/>
                 <item algoitem="noteMax PREND_LA_VALEUR note" code="5#noteMax#note#pasliste"/>
@@ -61,6 +60,7 @@
                     <item algoitem="FIN_SINON" code="11#finsinon"/>
                 </item>
             </item>
+            <item algoitem="somme PREND_LA_VALEUR somme+note" code="5#somme#somme+note#pasliste"/>
             <item algoitem="FIN_POUR" code="14#finpour"/>
         </item>
         <item algoitem="AFFICHER &quot;Nombre de notes saisies : &quot;" code="4#Nombre de notes saisies : #0"/>
@@ -71,7 +71,7 @@
         <item algoitem="AFFICHER &quot;Votre moyenne est : &quot;" code="4#Votre moyenne est : #0"/>
         <item algoitem="AFFICHER moyenne" code="3#moyenne#1#pasliste"/>
         <item algoitem="AFFICHER &quot;Note minimale : &quot;" code="4#Note minimale : #0"/>
-        <item algoitem="AFFICHER noteMin" code="3#noteMin#0#pasliste"/>
+        <item algoitem="AFFICHER noteMin" code="3#noteMin#1#pasliste"/>
         <item algoitem="AFFICHER &quot;Note maximale : &quot;" code="4#Note maximale : #0"/>
         <item algoitem="AFFICHER noteMax" code="3#noteMax#1#pasliste"/>
         <item algoitem="SI (moyenne>=10) ALORS" code="6#moyenne>=10">
